@@ -1,4 +1,4 @@
-<detail>
+<details>
 <summary>📋Sprint review 14-3-2024</summary>
 
 Ik heb op donderdag een gesprek gehad met het bedrijf Funda over de overzicht/favorietenpagina. In dit gesprek heb ik de huidige status van mijn site laten zien.
