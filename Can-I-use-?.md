@@ -20,8 +20,6 @@ Div, unordered list and ordered list zijn goeie oplossingen en hebben een groter
 
 ### Unordered list & Ordered list.
 
-is ook een ander alternatief.
-
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/53007e10-e19b-4622-b2b4-dfc3884cf483)
 
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/71a34da0-c945-440e-98d0-60d5cc09433e)
