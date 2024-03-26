@@ -1,5 +1,8 @@
 Ik heb onderzoek gedaan met behulp van de website caniuse.com om te zien welke HTML- en CSS-elementen worden ondersteund en welke niet door verschillende browsers.
 
+# HTML
+
+Hier gaan we het hebben over de HTML syntax die ik heb gebruikt of wilde implementeren binnen mijn  project.
 
 # CSS
 
