@@ -4,6 +4,33 @@ Ik heb onderzoek gedaan met behulp van de website caniuse.com om te zien welke H
 
 Hier gaan we het hebben over de HTML syntax die ik heb gebruikt of wilde implementeren binnen mijn  project.
 
+### Figure
+
+Figure heb ik gebruikt voor het maken van de cards voor de website van funda. Ik ging er vanuit dat het door alles gesupport werd maar de oudere browsers supporten figure niet.
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/6223c72b-fe27-4c50-9b21-690a28695fe3)
+
+**Mogelijke oplossing?**
+
+Div, unordered list and ordered list zijn goeie oplossingen en hebben een grotere support van de browsers
+
+### DIV
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/b90a8ecb-69bc-4d1c-abf7-d94d6a19181e)
+
+### Unordered list & Ordered list.
+
+is ook een ander alternatief.
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/53007e10-e19b-4622-b2b4-dfc3884cf483)
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/71a34da0-c945-440e-98d0-60d5cc09433e)
+ 
+
+
+***
+
+
 # CSS
 
 Hier gaan we het hebben over de CSS syntax die ik heb gebruikt of wilde implementeren binnen mijn  project.
