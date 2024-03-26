@@ -1,8 +1,17 @@
-Ik heb een onderzoek gedaan met de website canIuse om te kijken welke html en css elementen ondersteund worden en welke niet door de verschillende browsers.
+Ik heb onderzoek gedaan met behulp van de website caniuse.com om te zien welke HTML- en CSS-elementen worden ondersteund en welke niet door verschillende browsers.
 
 # CSS Nesting
 
-Css nesting is een beetje tricky het is handig als je jou code wilt netjes overzichtelijk wilt hebben door selectoren van de parent in elkaar te nesten zorgt voor minder herhaling ook aan de hand van hoe jou code geschreven wordt. 
+CSS-nesting is een beetje tricky. Het is handig als je jouw code netjes en overzichtelijk wilt hebben, omdat het nesten van selectoren van de parent voor minder herhaling zorgt. Ook heeft het invloed op hoe jouw code geschreven wordt.
 
-css nesting is handig maar niet alle browsers supporten het nieuwere versies wel en oudere versies niet en Internet explorer helemaal niet. vele mobiele device browsers supporten het ook niet 
+CSS-nesting is handig, maar niet alle browsers ondersteunen het. Nieuwere versies doen dat wel, terwijl oudere versies dat niet doen. Internet Explorer ondersteunt het helemaal niet, en veel mobiele browsers doen dat ook niet.
+
+**Mogelijke oplossingen**
+
+Je kunt Sass installeren met Node en het vervolgens in je server.js importeren. Hiermee kun je CSS nesten, zoals je dat normaal zou doen. Sass compileert de geschreven CSS-syntax naar standaard CSS, dat alle browsers kunnen lezen. Als alternatief kun je CSS schrijven zonder te nesten, totdat andere browsers dit wel ondersteunen
+
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/01709959-a5e4-4acf-8c0f-5f81ca138b0e)
+
+# CSS scroll-timeline
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/44888aae-e9c7-4fb5-8dfa-b411cfe012ac)
