@@ -47,7 +47,7 @@ Polyfill is ook een optie waar ik nog nooit van gehoord had tot ik dit onderzoek
 
 Hier gaan we het hebben over de CSS syntax die ik heb gebruikt of wilde implementeren binnen mijn  project.
 
-### CSS Nesting
+## CSS Nesting
 
 CSS-nesting is een beetje tricky. Het is handig als je jouw code netjes en overzichtelijk wilt hebben, omdat het nesten van selectoren van de parent voor minder herhaling zorgt. Ook heeft het invloed op hoe jouw code geschreven wordt.
 
@@ -90,4 +90,17 @@ Ik had opgezocht naar andere alternatieven waar ik misschien wat mee kan doen en
 
 Alleen, zoals je kunt zien, worden deze tools ook niet allemaal ondersteund. Op zich kunnen ze worden gebruikt, maar wat er gebeurt als een browser verouderd is, is dat het effect niet werkt. De browser scrollt dan gewoon met de standaard scroll van de browser zelf.
 
+## Color
+
+Word niet door alle browsers gesupport 
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/09b135e6-6c84-49dc-a47e-3041c8ce058f)
+
+
+**Mogelijkke opllosingen ?**
+
+"Het gebruik van `{currentColor}` maakt het mogelijk om de kleur van een element over te nemen van de ouder waarin het is geplaatst. Dit wordt ook door de meeste browsers ondersteund."
+
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/ade69f20-0325-4933-a8bc-8e42dd27e425)
 
