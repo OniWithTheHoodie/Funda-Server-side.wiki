@@ -4,7 +4,7 @@ Ik heb onderzoek gedaan met behulp van de website caniuse.com om te zien welke H
 
 Hier gaan we het hebben over de HTML syntax die ik heb gebruikt of wilde implementeren binnen mijn  project.
 
-### Figure
+## Figure
 
 Figure heb ik gebruikt voor het maken van de cards voor de website van funda. Ik ging er vanuit dat het door alles gesupport werd maar de oudere browsers supporten figure niet.
 
@@ -24,6 +24,20 @@ Div, unordered list and ordered list zijn goeie oplossingen en hebben een groter
 
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/71a34da0-c945-440e-98d0-60d5cc09433e)
  
+## Input & Label
+
+Wordt niet door de oudere browsers gesupport wat je wel zou denken. 
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/c8cd7cf6-6127-44b6-9961-c061639737e1)
+
+![Schermafbeelding 2024-03-26 170743](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/1cb8a606-82ab-42df-9dd2-71ec03063800)
+
+
+**Mogelijke oplossing?**
+
+Voor de input zou je textarea, select of button kunnen gebruiken als inputfunctionaliteit. Voor de label zijn span en div mogelijk om het te stijlen als een omschrijving of label.
+
+Polyfill is ook een optie waar ik nog nooit van gehoord had tot ik dit onderzoek deed. Een polyfill is een JavaScript-functionaliteit waarmee je bijvoorbeeld een text-shadow, input of label kunt imiteren. Dit is handig voor browsers zoals Internet Explorer, die bijna niets ondersteunen.
 
 
 ***
