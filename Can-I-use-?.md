@@ -97,9 +97,9 @@ Word niet door alle browsers gesupport
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/09b135e6-6c84-49dc-a47e-3041c8ce058f)
 
 
-**Mogelijkke opllosingen ?**
+**Mogelijke oplossingen ?**
 
-"Het gebruik van `{currentColor}` maakt het mogelijk om de kleur van een element over te nemen van de ouder waarin het is geplaatst. Dit wordt ook door de meeste browsers ondersteund."
+Het gebruik van `{currentColor}` maakt het mogelijk om de kleur van een element over te nemen van de ouder waarin het is geplaatst. Dit wordt ook door de meeste browsers ondersteund."
 
 
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/ade69f20-0325-4933-a8bc-8e42dd27e425)
