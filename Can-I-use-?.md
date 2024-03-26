@@ -6,13 +6,13 @@ Hier gaan we het hebben over de HTML syntax die ik heb gebruikt of wilde impleme
 
 ## Figure
 
-Figure heb ik gebruikt voor het maken van de cards voor de website van funda. Ik ging er vanuit dat het door alles gesupport werd maar de oudere browsers supporten figure niet.
+`<Figure>` heb ik gebruikt voor het maken van de cards voor de website van funda. Ik ging er vanuit dat het door alles gesupport werd maar de oudere browsers supporten figure niet.
 
 ![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/6223c72b-fe27-4c50-9b21-690a28695fe3)
 
 **Mogelijke oplossing?**
 
-Div, unordered list and ordered list zijn goeie oplossingen en hebben een grotere support van de browsers
+`<Div>`, `<ul>` and `<li>` zijn goeie oplossingen en hebben een grotere support van de browsers
 
 ### DIV
 
@@ -35,9 +35,9 @@ Wordt niet door de oudere browsers gesupport wat je wel zou denken.
 
 **Mogelijke oplossing?**
 
-Voor de input zou je textarea, select of button kunnen gebruiken als inputfunctionaliteit. Voor de label zijn span en div mogelijk om het te stijlen als een omschrijving of label.
+Voor de input zou je `<textarea>`, `<select>` of `<button>` kunnen gebruiken als inputfunctionaliteit. Voor de `<label>` zijn span en `<div>` mogelijk om het te stijlen als een omschrijving of `<label>`.
 
-Polyfill is ook een optie waar ik nog nooit van gehoord had tot ik dit onderzoek deed. Een polyfill is een JavaScript-functionaliteit waarmee je bijvoorbeeld een text-shadow, input of label kunt imiteren. Dit is handig voor browsers zoals Internet Explorer, die bijna niets ondersteunen.
+Polyfill is ook een optie waar ik nog nooit van gehoord had tot ik dit onderzoek deed. Een polyfill is een JavaScript-functionaliteit waarmee je bijvoorbeeld een `{text-shadow}`, input of label kunt imiteren. Dit is handig voor browsers zoals Internet Explorer, die bijna niets ondersteunen.
 
 
 ***
