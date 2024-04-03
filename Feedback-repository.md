@@ -6,7 +6,7 @@ Hiervoor kreeg ik feedback
 
 ## Medestudenten binnen Funda
 
-**Nadira **
+**Nadira**
 
 ![Schermafbeelding 2024-04-03 111438](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/5d778b10-675a-4293-95be-00354178e764)
 
