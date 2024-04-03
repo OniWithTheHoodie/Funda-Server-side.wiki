@@ -4,11 +4,19 @@ Ik heb feedback gekregen op mijn repository van mijn medestudenten, zowel binnen
 
 Hiervoor kreeg ik feedback
 
-## Nadira 
+## Medestudenten binnen Funda
+
+**Nadira **
 
 ![Schermafbeelding 2024-04-03 111438](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/5d778b10-675a-4293-95be-00354178e764)
 
+**Remy**
 
-## Tom
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/ea49b50d-e3d3-47d3-aa46-43d1cf345fc4)
+
+
+## Medestudenten buiten Funda 
+
+**Tom**
 
 ![Schermafbeelding 2024-04-03 114449](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/959f5a9e-db00-4d6f-b8c5-0badd04aa5d9)
