@@ -20,3 +20,8 @@ Hiervoor kreeg ik feedback
 **Tom**
 
 ![Schermafbeelding 2024-04-03 114449](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/959f5a9e-db00-4d6f-b8c5-0badd04aa5d9)
+
+**Koen**
+
+![image](https://github.com/OniWithTheHoodie/Funda-Server-side/assets/144009897/e99c500b-63ea-45b9-99ea-d2af2cc2e9ed)
+
